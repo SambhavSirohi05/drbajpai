@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" class="homepage-snap-html">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Paediatric Urology Online</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Official platform for WOFSPU and ASPU. Discover paediatric urology guidelines, annual journal reviews, progress medals, and clinical workshops.">
+</head>
+<body>
+
+  <!-- Dynamic Header Injection -->
+  <div id="header-placeholder"></div>
+
+  <!-- Fullscreen Landing Section Wrapper -->
+  <div class="landing-hero-wrapper">
+    <!-- Hero Image Slider Banner -->
+    <section class="hero-slider-section">
+      <div class="slide-container">
+        
+        <!-- Slide 1 -->
+        <div class="hero-slide active">
+          <div class="hero-slide-bg" style="background-image: url('images/homepage_hero_3.png');"></div>
+          <div class="container hero-slide-content">
+            <span class="hero-slide-eyebrow">Academic Publishing & Reviews</span>
+            <h1 class="hero-slide-title serif-display">Balanced Reviews & Annual Publications</h1>
+            <p class="hero-slide-text">
+              Publishing comprehensive reviews on VUR, PUV, and reconstructive surgery to bridge the gap between outdated textbooks and journal scanning.
+            </p>
+            <a href="journals.html" class="btn btn-primary">Browse Journals Volume</a>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="hero-slide">
+          <div class="hero-slide-bg" style="background-image: url('images/homepage_hero_1.png');"></div>
+          <div class="container hero-slide-content">
+            <span class="hero-slide-eyebrow">World Federation of Societies for Paediatric Urology</span>
+            <h1 class="hero-slide-title serif-display">Global Advancements in Paediatric Urology</h1>
+            <p class="hero-slide-text">
+              "Developing the field of Paediatric Urology through optimal utilization of individual & collective efforts worldwide."
+            </p>
+            <a href="about.html" class="btn btn-primary">Discover Our Mission</a>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="hero-slide">
+          <div class="hero-slide-bg" style="background-image: url('images/homepage_hero_2.png');"></div>
+          <div class="container hero-slide-content">
+            <span class="hero-slide-eyebrow">ASPU & ISPU Collaborative Meetings</span>
+            <h1 class="hero-slide-title serif-display">Innovative Clinical Workshops & Symposia</h1>
+            <p class="hero-slide-text">
+              Unifying international surgeons to share reconstructive techniques, standardize surgical protocols, and improve patient care.
+            </p>
+            <a href="events.html" class="btn btn-primary">Explore Scientific Events</a>
+          </div>
+        </div>
+
+      </div>
+      <div class="slider-controls" id="slider-dots"></div>
+    </section>
+
+    <!-- Metrics / Stats Strip -->
+    <section class="stats-strip">
+      <div class="container stats-grid">
+        <div class="stats-item">
+          <div class="stats-number">1998</div>
+          <div class="stats-label">Year Founded</div>
+        </div>
+        <div class="stats-item">
+          <div class="stats-number">3</div>
+          <div class="stats-label">Affiliated Societies</div>
+        </div>
+        <div class="stats-item">
+          <div class="stats-number">7</div>
+          <div class="stats-label">Medal Recipients</div>
+        </div>
+        <div class="stats-item">
+          <div class="stats-number">Annual</div>
+          <div class="stats-label">Journal Reviews</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Core Content & Spotlight split -->
+  <section class="page-section">
+    <div class="container home-section-split">
+      
+      <!-- Main Columns Left: Highlights & Showcase -->
+      <div>
+        <h2 class="serif-display" style="font-size:32px; margin-bottom: 24px;">Welcome to Paediatric Urology Online</h2>
+        <p style="font-size: 16px; line-height: 1.8; margin-bottom: 32px; color: var(--text-charcoal);">
+          This official web portal serves as a unified digital platform for the <strong>World Federation of Societies for Paediatric Urology (WOFSPU)</strong>, the <strong>Asian Society for Paediatric Urology (ASPU)</strong>, and the <strong>Indian Society for Paediatric Urology (ISPU)</strong>. 
+          Our core objective is to advance educational standards, support multi-centric clinical trials, maintain indexed case registries, and provide high-quality annual publications reviewing paediatric surgical methods.
+        </p>
+
+        <!-- Teasers Grid -->
+        <div class="grid-2col" style="margin-top: 32px;">
+          <!-- Medal Teaser Card -->
+          <div class="content-card" id="medals-teaser">
+            <!-- Populated Dynamically -->
+          </div>
+
+          <!-- Journal Teaser Card -->
+          <div class="content-card" id="journal-teaser">
+            <!-- Populated Dynamically -->
+          </div>
+        </div>
+
+        <!-- Featured Product Spotlight -->
+        <div class="content-card" style="margin-top: 32px; display:flex; flex-direction:row; gap:24px; align-items:center;">
+          <div style="flex-shrink:0; width:120px; height:120px; background-color: var(--bg-warm-white); border-radius: 8px; display:flex; align-items:center; justify-content:center; border: 1px solid var(--border-warm);">
+            <span style="font-size:48px;">⚙️</span>
+          </div>
+          <div>
+            <span class="card-eyebrow">Medical Innovation & Technology</span>
+            <h3 class="card-title">AIIMS Muscle Stimulator</h3>
+            <p class="card-text" style="font-size:13.5px; margin-bottom: 12px;">
+              A specialized clinical stimulator designed for sphincter identification during Exstrophy-Epispadias complex surgeries and posterior sagittal reconstruction.
+            </p>
+            <a href="products.html" class="card-link">View Product Specifications &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Sidebar (Countdown, Spotlight) -->
+      <div>
+        <!-- Upcoming Event spotlight card -->
+        <div class="home-sidebar-card" id="upcoming-event-spotlight" style="margin-bottom: 32px;">
+          <!-- Populated Dynamically -->
+        </div>
+
+        <!-- News spotlight teaser -->
+        <div class="content-card" id="recent-news-teaser" style="padding: 0; overflow:hidden; border-color: var(--border-warm);">
+          <!-- Populated Dynamically -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Dynamic Footer Injection -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Shared Scripts -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
